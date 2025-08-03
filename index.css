@@ -1,0 +1,87 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 5px;
+    padding: 5px;
+    border: 15px solid black;
+    
+   
+}
+nav{
+    background-color: yellowgreen;
+    color: black;
+    padding: 5px;
+    margin: 5px;
+}
+ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    padding: 0;
+    margin: 0;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+header{
+    background-color: tomato;
+    color: black;
+    text-align: center ;
+    padding: 20px;
+}
+/*estilos para el contenedor del carrusel*/
+#carrusel-container{
+    overflow: hidden;/*ocultar el desbordamiento del contenido de carrusel*/
+    position: relative;/*elemento de manera relativa*/
+}
+#carrusel{
+    display: flex;/*muestra los elementos del carrusel en linea*/
+    animation: carruselAnimation 10s linear infinite;/*aplica animacion al carrusel*/
+}
+/*animacion del carrucel de imagenes*/
+@keyframes carruselAnimation{
+    0%{
+        transform: translateX(0);/*sin desplazamiento al inicio de la animacion*/
+    }
+    25%{
+        transform: translateX(0);
+    }
+    50%{
+        transform: translateX(-100%);/*desplaza las imagenes hacia la izquierda en la mitad*/
+    }
+    75%{
+        transform: translateX(-100);/*sin desplazamiento en el tercer cuarto de la mitad de la animacion*/
+    }
+    100%{
+        transform: translateX(0),/* sin desplazamiento al final de la animacion*/
+    }
+    
+}
+section{
+    display: flex;
+    flex-wrap: wrap;/*alinear los elementos de la sección por si no caben en la primer linea, pasen a la segunda linea*/
+    justify-content: space-around;
+    padding: 20px;
+}
+img{
+    width: 190px;
+    height: 190px;
+}
+.video-container{
+    width: 300px;
+    margin: 10px;
+    position: relative;
+}
+.video-container video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;/*no deja distorcionar el video*/
+    border: 1px solid #333;
+}
+
+p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    background-color: rgb(48, 48, 173);
+    color: white;
+}

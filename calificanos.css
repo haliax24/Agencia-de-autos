@@ -1,0 +1,55 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: peru;
+    margin: 0%;
+    padding: 0%;
+    display: flex;/*utiliza el modelo de caja flexible para alinear*/
+    justify-content: center;/*centrar de forma horizontal los elementos secundarios*/
+    align-items: center; /*centrar de forma vertical los elementos secundarios*/
+    height: 100vh;/*establece la altura del cuerpo al 100%*/
+    /*viewport height significa altura del dispositivo*/
+
+}
+/*estilos para el formulario*/
+form{
+    background-color: yellowgreen;
+     padding: 20px;
+     border-radius: 8px;
+     box-shadow: 0 0 10px rgba(0, 0 , 0,0.5); /* pone sombra al formulario*/
+     width: 400px;
+    
+}
+label{
+    display: block;/*hacer que las etiquetas se muestren en bloques*/
+    margin-bottom: 10px;
+}
+
+/*estilos para los campos de entrada*/
+input{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    box-sizing: border-box;/*incluir un relleno en el borde, en el ancho y alto del input*/
+}
+/*estilo para el menú desplegable*/
+select{
+    width: 100%;
+    padding: 8px; /*relleno*/
+    margin-bottom: 15px; /*margen*/
+    box-sizing: border-box;
+}
+/*estilo al boton*/
+button{
+    background-color: yellow;
+    color: black;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer; /*cambia el cursor a una mano al pasar por el botón*/
+}
+button:hover{/*hace que cambie de color el boton al pasar el cursor por encima de el*/
+    background-color: aqua;
+}
+h2{
+    background-color: white;
+}

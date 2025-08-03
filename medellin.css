@@ -1,0 +1,61 @@
+body{
+    background-color: yellow;
+    color: black;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 20px;
+    text-align: center;
+  
+    margin: 0;
+    padding: 0;
+    border: 5px solid white;
+}
+nav{
+    background-color: white;
+    
+}
+ul{
+    display: flex;
+    justify-content: space-around;
+    text-align: left;
+   
+}
+a{
+    text-decoration: none;
+    color: black;
+    
+}
+
+#carrusel-container{
+    overflow: hidden;/*ocultar el desbordamiento del contenido de carrusel*/
+    position: relative;/*elemento de manera relativa*/
+}
+#carrusel{
+    display: flex;/*muestra los elementos del carrusel en linea*/
+    animation: carruselAnimation 10s linear infinite;/*aplica animacion al carrusel*/
+}
+/*animacion del carrucel de imagenes*/
+@keyframes carruselAnimation{
+    0%{
+        transform: translateX(0);/*sin desplazamiento al inicio de la animacion*/
+    }
+    25%{
+        transform: translateX(0);
+    }
+    50%{
+        transform: translateX(-100%);/*desplaza las imagenes hacia la izquierda en la mitad*/
+    }
+    75%{
+        transform: translateX(-100);/*sin desplazamiento en el tercer cuarto de la mitad de la animacion*/
+    }
+    100%{
+        transform: translateX(0),/* sin desplazamiento al final de la animacion*/
+    }
+    
+}
+img{
+    width: 400px;
+    height: 400px;
+}
+p{
+    background-color: white;
+}

@@ -1,0 +1,84 @@
+body{
+    background-color: aquamarine;
+    color: black;
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border: 10px solid white;
+}
+nav{
+    background-color: white;
+    
+}
+ul{
+    display: flex;
+    justify-content: space-around;
+    text-align: left;
+   
+}
+a{
+    text-decoration: none;
+    color: black;
+    
+}
+h1{
+    text-align: center;
+}
+#carrusel-container{
+    overflow: hidden;/*ocultar el desbordamiento del contenido de carrusel*/
+    position: relative;/*elemento de manera relativa*/
+}
+#carrusel{
+    display: flex;/*muestra los elementos del carrusel en linea*/
+    animation: carruselAnimation 10s linear infinite;/*aplica animacion al carrusel*/
+}
+/*animacion del carrucel de imagenes*/
+@keyframes carruselAnimation{
+    0%{
+        transform: translateX(0);/*sin desplazamiento al inicio de la animacion*/
+    }
+    25%{
+        transform: translateX(0);
+    }
+    50%{
+        transform: translateX(-100%);/*desplaza las imagenes hacia la izquierda en la mitad*/
+    }
+    75%{
+        transform: translateX(-100);/*sin desplazamiento en el tercer cuarto de la mitad de la animacion*/
+    }
+    100%{
+        transform: translateX(0),/* sin desplazamiento al final de la animacion*/
+    }
+    
+}
+img{
+    width: 190px;
+    height: 190px;
+}
+section{
+    display: flex;
+    flex-wrap: wrap;/*alinear los elementos de la sección por si no caben en la primer linea, pasen a la segunda linea*/
+    justify-content: space-around;
+    padding: 20px;
+}
+.video-container{
+    width: 300px;
+    margin: 10px;
+    position: relative;
+}
+.video-container video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;/*no deja distorcionar el video*/
+    border: 1px solid #333;
+}
+.video-description{
+    text-align: center;
+    margin-top: 10px;
+}
+p{
+    background-color: aliceblue;
+}
+footer{
+    background-color: aliceblue;
+}
